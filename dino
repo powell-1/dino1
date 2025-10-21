@@ -1,0 +1,33 @@
+class Dinosaur:
+    def __init__(self, name, species, diet, age):
+        self.name = name
+        self.species = species
+        self.diet = diet
+        self.age = age
+
+    def roar(self):
+        print(f"{self.name} lets out a mighty roar!")
+
+    def eat(self):
+        if self.diet == "herbivore":
+            print(f"{self.name} eats plants")
+        elif self.diet == "carnivore":
+            print(f"{self.name} eats meat")
+        else:
+            print("invalid")
+
+    def info(self):
+        print(f"Name: {self.name}")
+        print(f"Species: {self.species}")
+        print(f"Diet: {self.diet}")
+        print(f"Age: {self.age} years old")
+        print("---------------------")
+
+Dino1 = Dinosaur("Rex", "T-Rex", "carnivore", 20)
+Dino2 = Dinosaur("Tyler", "Triceratops", "herbivore", 25)
+Dino3 = Dinosaur("Vincent", "Velociraptor", "carnivore", 17)
+
+Dino1.roar()
+Dino2.eat()
+print("---------------------")
+Dino3.info()
